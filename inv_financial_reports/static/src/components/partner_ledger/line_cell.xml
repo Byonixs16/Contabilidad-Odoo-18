@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<templates>
+    <t t-name="inv_financial_reports.PartnerLedgerLineCell" t-inherit="inv_financial_reports.AccountReportLineCell"/>
+</templates>
